@@ -21,7 +21,10 @@ Credit Recommendation Service
 - Требования могут изменяться в ходе разработки
 
 ## Команда
-Определяется
+<head></head>
+Старовойт Артур | @Arthur_Starovoyt | Lead Developer (1,3), Developer (1-4), QA (2), PM (4)
+Бичаев Илья | @Bartezan | PM (1,3), Developer (1-4), QA (4), Lead Developer (2)
+
 
 ## Спринты
 - Sprint 1 — подготовка архитектуры и каркаса сервиса
