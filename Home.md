@@ -22,8 +22,9 @@ Credit Recommendation Service
 
 ## Команда
 <head></head>
-Старовойт Артур | @Arthur_Starovoyt | Lead Developer (1,3), Developer (1-4), QA (2), PM (4)
-Бичаев Илья | @Bartezan | PM (1,3), Developer (1-4), QA (4), Lead Developer (2)
+Артур Старовойт | @Arthur_Starovoyt | Lead Developer (1,3), Developer (1-4), QA (2), PM (4)
+
+Илья  Бичаев | @Bartezan | PM (1,3), Developer (1-4), QA (4), Lead Developer (2)
 
 
 ## Спринты
