@@ -35,7 +35,7 @@
 
 ## Быстрый старт для разработчиков
 1. Клонировать репозиторий:
-git clone https://github.com/ArthurStarovoyt/bank-credit-recommendations.git
+git clone https://github.com/Arthur3323/bank-credit-recommendations.git
 
 2. Запустить базу данных:
 docker-compose up -d
