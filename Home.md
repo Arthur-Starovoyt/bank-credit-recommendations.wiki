@@ -21,9 +21,8 @@
 - Особенность: требования могут изменяться в ходе разработки
 
 ## Команда
-
-
 Артур Старовойт | Lead Developer (1,3), Developer (1-4), QA (2), PM (4) | @Arthur_Starovoyt |
+
 Илья Бичаев     | PM (1,3), Developer (1-4), QA (4), Lead Developer (2) | @Bartezan |
 
 ## Текущий статус проекта
