@@ -73,7 +73,9 @@ curl http://localhost:8080/health
 ### Sprint 1 — Базовая архитектура и MVP (завершён)
 
 Переход на H2 + JDBC ✅
+
 Реализация трёх статических правил рекомендаций ✅
+
 REST-эндпоинт /recommendation/{user_id} ✅
 
 
